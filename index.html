@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="uk" itemscope itemtype="https://schema.org/Person">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Сайт-візитка — NAME</title>
+  <meta name="description" content="Офіційний сайт-візитка: про мене, навички, портфоліо, контакти." />
+  <meta name="theme-color" content="#0ea5e9" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header role="banner">
+    <div class="container topbar">
+      <div class="brand" itemprop="name">
+        <span>NAME</span>
+      </div>
+      <nav aria-label="Головна навігація">
+        <ul id="mainMenu" role="list">
+          <li><a href="#about" aria-current="page">Про мене</a></li>
+          <li><a href="#skills">Навички</a></li>
+          <li><a href="#projects">Проєкти</a></li>
+          <li><a href="#contact">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="container" role="main">
+    <section class="hero" aria-label="Привітання">
+      <div>
+        <h1>Привіт! Я NAME — Front-end / .NET розробник.</h1>
+        <p class="subtitle">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin a turpis vel justo luctus bibendum.</p>
+      </div>
+      <aside class="card avatar" aria-label="Фото">
+        <div>😊</div>
+      </aside>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <header>
+        <h2 id="about-title">Про мене</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      </header>
+      <div class="about">
+        <article class="card">
+          <h3>Досвід</h3>
+          <p>Пройдені курси:</p>
+          <ul>
+            <li>HTML & CSS — Lorem ipsum dolor sit amet.</li>
+            <li>JavaScript — Lorem ipsum dolor sit amet.</li>
+            <li>C# / .NET — Lorem ipsum dolor sit amet.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Про мене детальніше</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer blandit orci ut arcu fermentum, a volutpat nulla ullamcorper.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-title">
+      <header>
+        <h2 id="skills-title">Навички</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      </header>
+      <div class="skills">
+        <span class="chip">HTML5</span>
+        <span class="chip">CSS3</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">C# / .NET</span>
+      </div>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <header>
+        <h2 id="projects-title">Обрані проєкти</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      </header>
+      <div class="grid">
+        <article class="card project col-4">
+          <h3>Проєкт №1</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </article>
+        <article class="card project col-4">
+          <h3>Проєкт №2</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </article>
+        <article class="card project col-4">
+          <h3>Проєкт №3</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <header>
+        <h2 id="contact-title">Контакти</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      </header>
+      <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container foot">
+      <p>© <span id="year"></span> NAME. Усі права захищено.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
